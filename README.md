@@ -1,29 +1,13 @@
-💫 About Me:
-💫 About Me:
-🔭I’m currently working on AI-powered full-stack applications using Spring Boot, React & Gemini API
-
-🤝I’m looking to collaborate on Java backend or full-stack open source projects
-
-🤲I’m looking for help with advanced Microservices patterns & cloud deployments on AWS
-
-🌱I’m currently learning Microservices with Spring Cloud, Keycloak, Docker & AWS
-
-💬Ask me about Java, Spring Boot, REST APIs, React.js, Hibernate & SQL
-
-⚡Fun fact — I built a Chrome Extension that auto-suggests email replies u
-🌐 Socials:
-LinkedIn email
-
-💻 Tech Stack:
-Java HTML5 JavaScript CSS3 AWS Azure Oracle Bootstrap Apache Kafka React Spring Apache Apache Tomcat Apache Maven MySQL Postgres MongoDB Redis Hibernate Adobe Git GitHub Docker Kubernetes Meta Postman
-
-📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username= sonalikumari851135&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-
-![](https://streak-stats.demolab.com/?user= sonalikumari851135&theme=dark&hide_border=false)
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username= sonalikumari851135&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-![](https://komarev.com/ghpvc/?username= sonalikumari851135&icon=0&color=0)
+# 💫 About Me:
+🔭I'm currently working on AI-powered full-stack applications using Spring Boot, React & Gemini API<br>🤝I'm looking to collaborate on Java backend or full-stack open source projects<br>🤲I'm looking for help with advanced Microservices patterns & cloud deployments on AWS<br>🌱I'm currently learning Microservices with Spring Cloud, Keycloak, Docker & AWS<br>💬Ask me about Java, Spring Boot, REST APIs, React.js, Hibernate & SQL<br>⚡Fun fact — I built a Chrome Extension that auto-suggests email replies u
 
 
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/akbar.39566) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/akbar-alam2345/) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Akbar Alam) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akbaralam9255@gmail.com) 
+
+# 💻 Tech Stack:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![CrateDB](https://img.shields.io/badge/CrateDB-009DC7?style=for-the-badge&logo=CrateDB&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=akbaralm8414&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=akbaralm8414&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=akbaralm8414&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
