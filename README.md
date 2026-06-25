@@ -1,6 +1,5 @@
 # 💫 About Me:
-🔭I'm currently working on AI-powered full-stack applications using Spring Boot, React & Gemini API<br>🤝I'm looking to collaborate on Java backend or full-stack open source projects<br>🤲I'm looking for help with advanced Microservices patterns & cloud deployments on AWS<br>🌱I'm currently learning Microservices with Spring Cloud, Keycloak, Docker & AWS<br>💬Ask me about Java, Spring Boot, REST APIs, React.js, Hibernate & SQL<br>⚡Fun fact — I built a Chrome Extension that auto-suggests email replies u
-
+🔭I'm currently working on AI-powered full-stack applications using Spring Boot, React & Gemini API<br>🤝I'm looking to collaborate on Java backend or full-stack open source projects<br>🤲I'm looking for help with advanced Microservices patterns & cloud deployments on AWS<br>🌱I'm currently learning Microservices with Spring Cloud, Keycloak, Docker & AWS<br>💬Ask me about Java, Spring Boot, REST APIs, React.js, Hibernate & SQL<br>
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://https://www.linkedin.com/in/sonali-kumari-9a9b88414/)  [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sonalisinghomg@gmail.com) 
